@@ -9,7 +9,7 @@ const bunnies = document.querySelectorAll('.lodger');
 function showDust() {
   const n = Number(days.value);
   const clean = Math.max(0, 1 - n / EVERY / 2);
-  const [word, color, count] = clean >= 0.7 ? ['Sparkling', '#23895c', 0] : clean >= 0.45 ? ['Good enough', '#b36b00', 1] : ['Needs love', '#c23a31', clean < 0.2 ? 3 : 2];
+  const [word, color, count] = clean >= 0.7 ? ['Dust-free', '#23895c', 0] : clean >= 0.45 ? ['Getting dusty', '#b36b00', 1] : ['Bunny alert', '#c23a31', clean < 0.2 ? 3 : 2];
   const ago = n === 0 ? 'today' : n === 1 ? 'yesterday' : `${n} days ago`;
   $('days-text').textContent = ago;
   days.setAttribute('aria-valuetext', ago);
